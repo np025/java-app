@@ -102,6 +102,13 @@ The dashboard uses the `ai-agent-web` namespace for its own pod and the `demo`
 namespace for the application pods it monitors. Its Kubernetes role is
 read-only.
 
+### Dashboard screenshot
+
+The dashboard shows pod health and the AI-generated findings, including
+troubleshooting suggestions:
+
+![Kubernetes AI Agent dashboard showing pod status and an AI finding](ai-agent-web/dashboard-screenshot.png)
+
 ## Troubleshooting: `Pending` / `ErrImagePull`
 
 In the local dashboard test, a pod in namespace `demo` was `Pending` and had
